@@ -75,6 +75,12 @@
               "subject": "Математика",
               "value": 5,
               "raw": "5"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Математика",
+              "value": 4,
+              "raw": "4"
             }
           ],
           "absences": [],
@@ -85,13 +91,13 @@
             }
           ],
           "stats": {
-            "avg": 4.58,
-            "count": 12,
+            "avg": 4.54,
+            "count": 13,
             "absences_count": 0,
             "late_count": 1
           },
           "metrics": {
-            "relation_percent": 92.4,
+            "relation_percent": 91.2,
             "recovery_percent": 0,
             "recovery_avg": 0,
             "recovery_events": 0,
@@ -103,15 +109,15 @@
                 "percent": 100.0,
                 "count": 1
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 3.67,
                 "percent": 73.3,
                 "count": 3
               },
               "Перевозчикова Н.П.": {
-                "avg": 4.44,
-                "percent": 88.9,
-                "count": 9
+                "avg": 4.4,
+                "percent": 88.0,
+                "count": 10
               },
               "Борисова Е. Я.": {
                 "avg": 3.67,
@@ -119,9 +125,9 @@
                 "count": 3
               },
               "Скрипник А.Н.": {
-                "avg": 4.29,
-                "percent": 85.7,
-                "count": 7
+                "avg": 4.25,
+                "percent": 85.0,
+                "count": 8
               },
               "Геккер В.Ю.": {
                 "avg": 5.0,
@@ -129,9 +135,9 @@
                 "count": 1
               },
               "Касимова Р. Б.": {
-                "avg": 4.8,
-                "percent": 96.0,
-                "count": 5
+                "avg": 4.67,
+                "percent": 93.3,
+                "count": 6
               },
               "Горячкина М. В.": {
                 "avg": 5.0,
@@ -139,24 +145,24 @@
                 "count": 2
               },
               "Решетов А.М.": {
-                "avg": 4.67,
-                "percent": 93.3,
-                "count": 3
+                "avg": 4.5,
+                "percent": 90.0,
+                "count": 4
               },
               "Пацхверова Ю. К.": {
-                "avg": 4.75,
-                "percent": 95.0,
-                "count": 4
+                "avg": 4.6,
+                "percent": 92.0,
+                "count": 5
               },
               "Сухов П. Б.": {
-                "avg": 4.75,
-                "percent": 95.0,
-                "count": 4
+                "avg": 4.6,
+                "percent": 92.0,
+                "count": 5
               },
               "Гранкина И.О.": {
-                "avg": 4.67,
-                "percent": 93.3,
-                "count": 3
+                "avg": 4.5,
+                "percent": 90.0,
+                "count": 4
               },
               "Арутюнян Ю. Г.": {
                 "avg": 5.0,
@@ -2026,6 +2032,12 @@
               "subject": "Технология",
               "value": 5,
               "raw": "оп13 минут, 5 раб.на ур."
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Математика",
+              "value": 5,
+              "raw": "атт.5"
             }
           ],
           "absences": [
@@ -2118,59 +2130,67 @@
           ],
           "stats": {
             "avg": 4.81,
-            "count": 309,
+            "count": 310,
             "absences_count": 9,
             "late_count": 12
           },
           "metrics": {
             "relation_percent": 96.4,
-            "recovery_percent": 0,
-            "recovery_avg": 0,
-            "recovery_events": 0,
-            "recovery_history": [],
+            "recovery_percent": 100.0,
+            "recovery_avg": 5.0,
+            "recovery_events": 1,
+            "recovery_history": [
+              {
+                "subject": "Математика",
+                "absenceDate": "17.12.2026",
+                "gradeDate": "21.12.2026",
+                "grade": 5,
+                "missed": 3
+              }
+            ],
             "streak": 21,
             "relations_by_teacher": {
               "Решетов А.М.": {
                 "avg": 4.71,
-                "percent": 94.1,
-                "count": 58
+                "percent": 94.2,
+                "count": 59
               },
               "Пацхверова Ю. К.": {
                 "avg": 4.75,
                 "percent": 95.0,
-                "count": 156
+                "count": 157
               },
               "Перевозчикова Н.П.": {
                 "avg": 4.77,
                 "percent": 95.3,
-                "count": 239
+                "count": 240
               },
               "Касимова Р. Б.": {
                 "avg": 4.77,
                 "percent": 95.4,
-                "count": 108
+                "count": 109
               },
               "Сухов П. Б.": {
                 "avg": 4.7,
-                "percent": 93.9,
-                "count": 69
+                "percent": 94.0,
+                "count": 70
               },
               "Скрипник А.Н.": {
                 "avg": 4.74,
                 "percent": 94.8,
-                "count": 92
+                "count": 93
               },
               "Гранкина И.О.": {
                 "avg": 4.71,
-                "percent": 94.1,
-                "count": 58
+                "percent": 94.2,
+                "count": 59
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 4.8,
                 "percent": 95.9,
                 "count": 127
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 4.87,
                 "percent": 97.4,
                 "count": 23
@@ -5444,6 +5464,15 @@
         },
         {
           "date": "21.12.2026",
+          "lesson_num": "3",
+          "subject": "Математика",
+          "subject_norm": "Математика",
+          "topic": "Сложение и вычитание смешанных чисел",
+          "hw": "п.32, №5.301,5.308 всем. +Мише 5.247",
+          "teacher": "Пацхверова Ю.К."
+        },
+        {
+          "date": "21.12.2026",
           "lesson_num": "4",
           "subject": "Русский язык",
           "subject_norm": "Русский язык",
@@ -6992,6 +7021,30 @@
               "subject": "Математика",
               "value": 3,
               "raw": "3"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Математика",
+              "value": 4,
+              "raw": "4"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Информатика",
+              "value": 5,
+              "raw": "5-, 5"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Информатика",
+              "value": 5,
+              "raw": "5-, 5"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Математика",
+              "value": 4,
+              "raw": "4-"
             }
           ],
           "absences": [
@@ -7063,8 +7116,8 @@
             }
           ],
           "stats": {
-            "avg": 3.9,
-            "count": 250,
+            "avg": 3.91,
+            "count": 254,
             "absences_count": 5,
             "late_count": 11
           },
@@ -7077,11 +7130,11 @@
             "streak": 4,
             "relations_by_teacher": {
               "Филатова А.А.": {
-                "avg": 4.69,
-                "percent": 93.8,
-                "count": 16
+                "avg": 4.72,
+                "percent": 94.4,
+                "count": 18
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.78,
                 "percent": 75.7,
                 "count": 50
@@ -7089,12 +7142,12 @@
               "Пацхверова Ю. К.": {
                 "avg": 3.8,
                 "percent": 76.0,
-                "count": 84
+                "count": 86
               },
               "Касимова Р. Б.": {
-                "avg": 3.83,
-                "percent": 76.7,
-                "count": 66
+                "avg": 3.84,
+                "percent": 76.8,
+                "count": 68
               },
               "Геккер В.Ю.": {
                 "avg": 3.53,
@@ -7103,28 +7156,28 @@
               },
               "Перевозчикова Н.П.": {
                 "avg": 3.56,
-                "percent": 71.2,
-                "count": 156
+                "percent": 71.3,
+                "count": 158
               },
               "Решетов А.М.": {
-                "avg": 3.64,
-                "percent": 72.9,
-                "count": 38
+                "avg": 3.66,
+                "percent": 73.2,
+                "count": 40
               },
               "Сухов П. Б.": {
-                "avg": 3.64,
-                "percent": 72.8,
-                "count": 45
+                "avg": 3.65,
+                "percent": 73.1,
+                "count": 47
               },
               "Скрипник А.Н.": {
-                "avg": 3.31,
-                "percent": 66.3,
-                "count": 86
+                "avg": 3.33,
+                "percent": 66.5,
+                "count": 88
               },
               "Гранкина И.О.": {
-                "avg": 3.64,
-                "percent": 72.9,
-                "count": 38
+                "avg": 3.66,
+                "percent": 73.2,
+                "count": 40
               },
               "Горячкина М. В.": {
                 "avg": 4.94,
@@ -7136,7 +7189,7 @@
                 "percent": 98.2,
                 "count": 11
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 2.98,
                 "percent": 59.6,
                 "count": 41
@@ -8286,6 +8339,12 @@
               "subject": "Англ.яз",
               "value": 3,
               "raw": "3-раб.на уроке"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Информатика",
+              "value": 4,
+              "raw": "4"
             }
           ],
           "absences": [
@@ -8414,7 +8473,7 @@
           ],
           "stats": {
             "avg": 3.64,
-            "count": 181,
+            "count": 182,
             "absences_count": 29,
             "late_count": 1
           },
@@ -8435,9 +8494,9 @@
             "streak": 3,
             "relations_by_teacher": {
               "Филатова А.А.": {
-                "avg": 4.13,
-                "percent": 82.7,
-                "count": 15
+                "avg": 4.12,
+                "percent": 82.5,
+                "count": 16
               },
               "Геккер В.Ю.": {
                 "avg": 3.6,
@@ -8489,7 +8548,7 @@
                 "percent": 97.8,
                 "count": 9
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.47,
                 "percent": 69.3,
                 "count": 43
@@ -8529,7 +8588,7 @@
                 "percent": 67.9,
                 "count": 28
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 3.03,
                 "percent": 60.7,
                 "count": 30
@@ -9560,6 +9619,24 @@
               "subject": "Информатика",
               "value": 4,
               "raw": "4"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Информатика",
+              "value": 5,
+              "raw": "5, 3"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Информатика",
+              "value": 3,
+              "raw": "5, 3"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Математика",
+              "value": 2,
+              "raw": "2"
             }
           ],
           "absences": [
@@ -9952,19 +10029,23 @@
             {
               "date": "17.12.2026",
               "subject": "Англ.яз"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Математика"
             }
           ],
           "stats": {
-            "avg": 4.07,
-            "count": 167,
+            "avg": 4.05,
+            "count": 170,
             "absences_count": 74,
-            "late_count": 23
+            "late_count": 24
           },
           "metrics": {
-            "relation_percent": 80.9,
-            "recovery_percent": 96.7,
-            "recovery_avg": 4.83,
-            "recovery_events": 6,
+            "relation_percent": 80.3,
+            "recovery_percent": 82.5,
+            "recovery_avg": 4.12,
+            "recovery_events": 7,
             "recovery_history": [
               {
                 "subject": "ИЗО",
@@ -10002,6 +10083,13 @@
                 "missed": 3
               },
               {
+                "subject": "Математика",
+                "absenceDate": "07.12.2026",
+                "gradeDate": "21.12.2026",
+                "grade": 2,
+                "missed": 10
+              },
+              {
                 "subject": "Технология",
                 "absenceDate": "08.12.2026",
                 "gradeDate": "15.12.2026",
@@ -10012,24 +10100,24 @@
             "streak": 4,
             "relations_by_teacher": {
               "Филатова А.А.": {
-                "avg": 4.25,
-                "percent": 85.0,
-                "count": 8
+                "avg": 4.2,
+                "percent": 84.0,
+                "count": 10
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.97,
                 "percent": 79.3,
                 "count": 29
               },
               "Пацхверова Ю. К.": {
-                "avg": 4.16,
-                "percent": 83.3,
-                "count": 54
+                "avg": 4.09,
+                "percent": 81.8,
+                "count": 55
               },
               "Касимова Р. Б.": {
-                "avg": 4.17,
-                "percent": 83.4,
-                "count": 46
+                "avg": 4.08,
+                "percent": 81.6,
+                "count": 47
               },
               "Геккер В.Ю.": {
                 "avg": 4.29,
@@ -10037,11 +10125,11 @@
                 "count": 7
               },
               "Перевозчикова Н.П.": {
-                "avg": 3.9,
-                "percent": 77.9,
-                "count": 100
+                "avg": 3.86,
+                "percent": 77.2,
+                "count": 101
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 3.74,
                 "percent": 74.8,
                 "count": 29
@@ -10052,24 +10140,24 @@
                 "count": 53
               },
               "Скрипник А.Н.": {
-                "avg": 3.76,
-                "percent": 75.2,
-                "count": 62
+                "avg": 3.71,
+                "percent": 74.2,
+                "count": 63
               },
               "Решетов А.М.": {
-                "avg": 4.07,
-                "percent": 81.4,
-                "count": 27
+                "avg": 3.93,
+                "percent": 78.7,
+                "count": 28
               },
               "Сухов П. Б.": {
-                "avg": 3.78,
-                "percent": 75.6,
-                "count": 33
+                "avg": 3.68,
+                "percent": 73.7,
+                "count": 34
               },
               "Гранкина И.О.": {
-                "avg": 4.07,
-                "percent": 81.4,
-                "count": 27
+                "avg": 3.93,
+                "percent": 78.7,
+                "count": 28
               },
               "Арутюнян Ю. Г.": {
                 "avg": 4.57,
@@ -11563,6 +11651,30 @@
               "subject": "Математика",
               "value": 4,
               "raw": "4"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Математика",
+              "value": 4,
+              "raw": "4"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Информатика",
+              "value": 5,
+              "raw": "5-, 5"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Информатика",
+              "value": 5,
+              "raw": "5-, 5"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Математика",
+              "value": 5,
+              "raw": "5-"
             }
           ],
           "absences": [
@@ -11787,7 +11899,7 @@
           ],
           "stats": {
             "avg": 4.85,
-            "count": 238,
+            "count": 242,
             "absences_count": 51,
             "late_count": 3
           },
@@ -11810,9 +11922,9 @@
               "Филатова А.А.": {
                 "avg": 5.0,
                 "percent": 100.0,
-                "count": 14
+                "count": 16
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 4.94,
                 "percent": 98.8,
                 "count": 48
@@ -11824,13 +11936,13 @@
               },
               "Пацхверова Ю. К.": {
                 "avg": 4.79,
-                "percent": 95.9,
-                "count": 73
+                "percent": 95.7,
+                "count": 75
               },
               "Перевозчикова Н.П.": {
-                "avg": 4.8,
-                "percent": 96.0,
-                "count": 149
+                "avg": 4.79,
+                "percent": 95.9,
+                "count": 151
               },
               "Борисова Е. Я.": {
                 "avg": 4.84,
@@ -11863,39 +11975,39 @@
                 "count": 26
               },
               "Касимова Р. Б.": {
-                "avg": 4.73,
-                "percent": 94.6,
-                "count": 59
+                "avg": 4.72,
+                "percent": 94.4,
+                "count": 61
               },
               "Геккер В.Ю.": {
                 "avg": 4.75,
                 "percent": 95.0,
                 "count": 12
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 4.75,
                 "percent": 95.0,
                 "count": 44
               },
               "Скрипник А.Н.": {
                 "avg": 4.72,
-                "percent": 94.5,
-                "count": 87
+                "percent": 94.4,
+                "count": 89
               },
               "Решетов А.М.": {
                 "avg": 4.58,
-                "percent": 91.6,
-                "count": 31
+                "percent": 91.5,
+                "count": 33
               },
               "Сухов П. Б.": {
-                "avg": 4.7,
-                "percent": 94.0,
-                "count": 43
+                "avg": 4.69,
+                "percent": 93.8,
+                "count": 45
               },
               "Гранкина И.О.": {
                 "avg": 4.58,
-                "percent": 91.6,
-                "count": 31
+                "percent": 91.5,
+                "count": 33
               },
               "Билгич Д. П.": {
                 "avg": 4.93,
@@ -12901,6 +13013,24 @@
               "subject": "Математика",
               "value": 4,
               "raw": "4"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Информатика",
+              "value": 4,
+              "raw": "4, 5"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Информатика",
+              "value": 5,
+              "raw": "4, 5"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Математика",
+              "value": 2,
+              "raw": "2"
             }
           ],
           "absences": [
@@ -13392,16 +13522,16 @@
             }
           ],
           "stats": {
-            "avg": 4.36,
-            "count": 160,
+            "avg": 4.34,
+            "count": 163,
             "absences_count": 100,
             "late_count": 21
           },
           "metrics": {
-            "relation_percent": 84.9,
-            "recovery_percent": 77.8,
-            "recovery_avg": 3.89,
-            "recovery_events": 8,
+            "relation_percent": 84.4,
+            "recovery_percent": 71.7,
+            "recovery_avg": 3.58,
+            "recovery_events": 10,
             "recovery_history": [
               {
                 "subject": "Английский язык",
@@ -13439,6 +13569,20 @@
                 "missed": 3
               },
               {
+                "subject": "Математика",
+                "absenceDate": "14.12.2026",
+                "gradeDate": "21.12.2026",
+                "grade": 2,
+                "missed": 6
+              },
+              {
+                "subject": "Информатика",
+                "absenceDate": "14.12.2026",
+                "gradeDate": "21.12.2026",
+                "grade": 4,
+                "missed": 3
+              },
+              {
                 "subject": "История",
                 "absenceDate": "05.10.2026",
                 "gradeDate": "18.11.2026",
@@ -13463,24 +13607,24 @@
             "streak": 6,
             "relations_by_teacher": {
               "Филатова А.А.": {
-                "avg": 4.75,
-                "percent": 95.0,
-                "count": 8
+                "avg": 4.7,
+                "percent": 94.0,
+                "count": 10
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 4.23,
                 "percent": 84.6,
                 "count": 25
               },
               "Пацхверова Ю. К.": {
-                "avg": 4.11,
-                "percent": 82.2,
-                "count": 53
+                "avg": 4.04,
+                "percent": 80.7,
+                "count": 54
               },
               "Касимова Р. Б.": {
-                "avg": 4.0,
-                "percent": 80.0,
-                "count": 50
+                "avg": 3.92,
+                "percent": 78.5,
+                "count": 51
               },
               "Геккер В.Ю.": {
                 "avg": 4.22,
@@ -13488,11 +13632,11 @@
                 "count": 9
               },
               "Перевозчикова Н.П.": {
-                "avg": 4.18,
-                "percent": 83.6,
-                "count": 101
+                "avg": 4.14,
+                "percent": 82.8,
+                "count": 102
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 4.66,
                 "percent": 93.1,
                 "count": 32
@@ -13503,9 +13647,9 @@
                 "count": 52
               },
               "Скрипник А.Н.": {
-                "avg": 4.07,
-                "percent": 81.5,
-                "count": 65
+                "avg": 4.01,
+                "percent": 80.3,
+                "count": 66
               },
               "Горячкина М. В.": {
                 "avg": 4.88,
@@ -13548,19 +13692,19 @@
                 "count": 12
               },
               "Решетов А.М.": {
-                "avg": 3.73,
-                "percent": 74.7,
-                "count": 29
+                "avg": 3.62,
+                "percent": 72.5,
+                "count": 30
               },
               "Сухов П. Б.": {
-                "avg": 3.56,
-                "percent": 71.1,
-                "count": 33
+                "avg": 3.47,
+                "percent": 69.5,
+                "count": 34
               },
               "Гранкина И.О.": {
-                "avg": 3.73,
-                "percent": 74.7,
-                "count": 29
+                "avg": 3.62,
+                "percent": 72.5,
+                "count": 30
               },
               "Билгич Д. П.": {
                 "avg": 3.78,
@@ -17242,6 +17386,42 @@
           "teacher": "Решетов А.М."
         },
         {
+          "date": "21.12.2026",
+          "lesson_num": "1",
+          "subject": "Математика",
+          "subject_norm": "Математика",
+          "topic": "Подготовка к КР",
+          "hw": "",
+          "teacher": "Решетов А.М."
+        },
+        {
+          "date": "21.12.2026",
+          "lesson_num": "2",
+          "subject": "Информатика",
+          "subject_norm": "Информатика",
+          "topic": "КР за 2 четверть. Создание новогодней презентации",
+          "hw": "нет",
+          "teacher": "Филатова А.А."
+        },
+        {
+          "date": "21.12.2026",
+          "lesson_num": "3",
+          "subject": "Математика",
+          "subject_norm": "Математика",
+          "topic": "Контрольная работа",
+          "hw": "нет",
+          "teacher": "Решетов А.М."
+        },
+        {
+          "date": "21.12.2026",
+          "lesson_num": "4",
+          "subject": "История",
+          "subject_norm": "История",
+          "topic": "АТТ",
+          "hw": "",
+          "teacher": ""
+        },
+        {
           "date": "23.12.2026",
           "lesson_num": "1",
           "subject": "Биология",
@@ -18431,6 +18611,18 @@
               "subject": "ВиС",
               "value": 5,
               "raw": "5"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Алгебра",
+              "value": 5,
+              "raw": "5"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Геометрия",
+              "value": 5,
+              "raw": "5"
             }
           ],
           "absences": [
@@ -18843,7 +19035,7 @@
           ],
           "stats": {
             "avg": 4.79,
-            "count": 196,
+            "count": 198,
             "absences_count": 89,
             "late_count": 12
           },
@@ -18925,16 +19117,16 @@
                 "count": 9
               },
               "Решетов А.М.": {
-                "avg": 4.67,
-                "percent": 93.4,
-                "count": 60
+                "avg": 4.68,
+                "percent": 93.7,
+                "count": 62
               },
               "Теряева К.Е.": {
-                "avg": 4.53,
-                "percent": 90.6,
-                "count": 31
+                "avg": 4.55,
+                "percent": 90.9,
+                "count": 32
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 4.74,
                 "percent": 94.8,
                 "count": 31
@@ -18966,13 +19158,13 @@
               },
               "Пацхверова Ю. К.": {
                 "avg": 4.79,
-                "percent": 95.7,
-                "count": 75
+                "percent": 95.8,
+                "count": 77
               },
               "Куряков И. Е.": {
-                "avg": 4.74,
-                "percent": 94.9,
-                "count": 43
+                "avg": 4.75,
+                "percent": 95.0,
+                "count": 44
               },
               "Ушаков Л. А.": {
                 "avg": 4.67,
@@ -19009,7 +19201,7 @@
                 "percent": 100.0,
                 "count": 9
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 4.75,
                 "percent": 95.0,
                 "count": 20
@@ -19736,6 +19928,12 @@
               "subject": "Геометрия",
               "value": 5,
               "raw": "5"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Алгебра",
+              "value": 5,
+              "raw": "5"
             }
           ],
           "absences": [
@@ -19796,7 +19994,7 @@
           ],
           "stats": {
             "avg": 4.81,
-            "count": 113,
+            "count": 114,
             "absences_count": 8,
             "late_count": 5
           },
@@ -19809,19 +20007,19 @@
             "streak": 22,
             "relations_by_teacher": {
               "Решетов А.М.": {
-                "avg": 4.68,
-                "percent": 93.5,
-                "count": 31
+                "avg": 4.69,
+                "percent": 93.8,
+                "count": 32
               },
               "Пацхверова Ю. К.": {
                 "avg": 4.82,
-                "percent": 96.4,
-                "count": 50
+                "percent": 96.5,
+                "count": 51
               },
               "Куряков И. Е.": {
-                "avg": 4.71,
-                "percent": 94.3,
-                "count": 28
+                "avg": 4.72,
+                "percent": 94.5,
+                "count": 29
               },
               "Филатова А.А.": {
                 "avg": 4.83,
@@ -19833,7 +20031,7 @@
                 "percent": 100.0,
                 "count": 12
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 4.86,
                 "percent": 97.1,
                 "count": 28
@@ -19893,7 +20091,7 @@
                 "percent": 94.3,
                 "count": 7
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 4.69,
                 "percent": 93.8,
                 "count": 13
@@ -21399,7 +21597,7 @@
                 "percent": 90.3,
                 "count": 30
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.87,
                 "percent": 77.4,
                 "count": 29
@@ -21444,7 +21642,7 @@
                 "percent": 88.9,
                 "count": 9
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 3.53,
                 "percent": 70.7,
                 "count": 14
@@ -21819,6 +22017,12 @@
             {
               "date": "17.12.2026",
               "subject": "ВиС",
+              "value": 4,
+              "raw": "4"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Английский язык",
               "value": 4,
               "raw": "4"
             }
@@ -22446,6 +22650,18 @@
             },
             {
               "date": "18.12.2026",
+              "subject": "Русский язык"
+            },
+            {
+              "date": "18.12.2026",
+              "subject": "Геометрия"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Алгебра"
+            },
+            {
+              "date": "21.12.2026",
               "subject": "Геометрия"
             }
           ],
@@ -22468,13 +22684,13 @@
             }
           ],
           "stats": {
-            "avg": 4.47,
-            "count": 53,
-            "absences_count": 156,
+            "avg": 4.46,
+            "count": 54,
+            "absences_count": 159,
             "late_count": 4
           },
           "metrics": {
-            "relation_percent": 86.1,
+            "relation_percent": 85.9,
             "recovery_percent": 80.0,
             "recovery_avg": 4.0,
             "recovery_events": 15,
@@ -22587,7 +22803,7 @@
             ],
             "streak": 5,
             "relations_by_teacher": {
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 4.1,
                 "percent": 82.0,
                 "count": 9
@@ -22603,14 +22819,14 @@
                 "count": 15
               },
               "Перевозчикова Н.П.": {
-                "avg": 4.42,
-                "percent": 88.4,
-                "count": 18
+                "avg": 4.4,
+                "percent": 88.0,
+                "count": 19
               },
               "Борисова Е. Я.": {
-                "avg": 4.23,
-                "percent": 84.6,
-                "count": 12
+                "avg": 4.21,
+                "percent": 84.3,
+                "count": 13
               },
               "Куряков И. Е.": {
                 "avg": 3.62,
@@ -22642,15 +22858,15 @@
                 "percent": 100.0,
                 "count": 3
               },
-              "Илларионова Ю.В.": {
-                "avg": 4.6,
-                "percent": 92.0,
-                "count": 5
-              },
-              "Скрипник А.Н.": {
+              "Илларилнова Ю.В.": {
                 "avg": 4.5,
                 "percent": 90.0,
                 "count": 6
+              },
+              "Скрипник А.Н.": {
+                "avg": 4.43,
+                "percent": 88.6,
+                "count": 7
               },
               "Решетов А.М.": {
                 "avg": 3.45,
@@ -24048,6 +24264,18 @@
               "subject": "Геометрия",
               "value": 3,
               "raw": "3-"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Алгебра",
+              "value": 3,
+              "raw": "3"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Геометрия",
+              "value": 3,
+              "raw": "3"
             }
           ],
           "absences": [
@@ -24216,12 +24444,12 @@
           ],
           "stats": {
             "avg": 3.43,
-            "count": 222,
+            "count": 224,
             "absences_count": 37,
             "late_count": 3
           },
           "metrics": {
-            "relation_percent": 66.9,
+            "relation_percent": 67.0,
             "recovery_percent": 70.0,
             "recovery_avg": 3.5,
             "recovery_events": 4,
@@ -24263,16 +24491,16 @@
                 "count": 8
               },
               "Решетов А.М.": {
-                "avg": 2.76,
-                "percent": 55.2,
-                "count": 64
+                "avg": 2.77,
+                "percent": 55.4,
+                "count": 66
               },
               "Теряева К.Е.": {
                 "avg": 2.84,
-                "percent": 56.8,
-                "count": 36
+                "percent": 56.9,
+                "count": 37
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.32,
                 "percent": 66.5,
                 "count": 34
@@ -24310,7 +24538,7 @@
               "Пацхверова Ю. К.": {
                 "avg": 3.04,
                 "percent": 60.9,
-                "count": 77
+                "count": 79
               },
               "Касимова Р. Б.": {
                 "avg": 3.83,
@@ -24318,9 +24546,9 @@
                 "count": 29
               },
               "Куряков И. Е.": {
-                "avg": 2.72,
-                "percent": 54.4,
-                "count": 42
+                "avg": 2.73,
+                "percent": 54.5,
+                "count": 43
               },
               "Ушаков Л. А.": {
                 "avg": 3.27,
@@ -24347,7 +24575,7 @@
                 "percent": 62.0,
                 "count": 9
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 3.06,
                 "percent": 61.1,
                 "count": 17
@@ -25571,6 +25799,18 @@
               "subject": "Геометрия",
               "value": 3,
               "raw": "3"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Алгебра",
+              "value": 4,
+              "raw": "4"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Английский язык",
+              "value": 4,
+              "raw": "4"
             }
           ],
           "absences": [
@@ -25911,12 +26151,12 @@
           ],
           "stats": {
             "avg": 3.98,
-            "count": 195,
+            "count": 197,
             "absences_count": 79,
             "late_count": 4
           },
           "metrics": {
-            "relation_percent": 80.7,
+            "relation_percent": 80.8,
             "recovery_percent": 80.0,
             "recovery_avg": 4.0,
             "recovery_events": 3,
@@ -25950,7 +26190,7 @@
                 "percent": 100.0,
                 "count": 15
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 4.02,
                 "percent": 80.5,
                 "count": 43
@@ -25961,24 +26201,24 @@
                 "count": 31
               },
               "Пацхверова Ю. К.": {
-                "avg": 3.62,
-                "percent": 72.4,
-                "count": 84
+                "avg": 3.63,
+                "percent": 72.5,
+                "count": 85
               },
               "Перевозчикова Н.П.": {
                 "avg": 4.09,
                 "percent": 81.8,
-                "count": 76
+                "count": 77
               },
               "Борисова Е. Я.": {
                 "avg": 3.86,
-                "percent": 77.2,
-                "count": 50
+                "percent": 77.3,
+                "count": 51
               },
               "Куряков И. Е.": {
-                "avg": 3.68,
-                "percent": 73.7,
-                "count": 57
+                "avg": 3.69,
+                "percent": 73.8,
+                "count": 58
               },
               "Ушаков Л. А.": {
                 "avg": 3.81,
@@ -26001,9 +26241,9 @@
                 "count": 25
               },
               "Решетов А.М.": {
-                "avg": 3.03,
-                "percent": 60.6,
-                "count": 55
+                "avg": 3.04,
+                "percent": 60.9,
+                "count": 56
               },
               "Теряева К.Е.": {
                 "avg": 2.92,
@@ -26015,15 +26255,15 @@
                 "percent": 68.0,
                 "count": 5
               },
-              "Илларионова Ю.В.": {
-                "avg": 3.89,
-                "percent": 77.9,
-                "count": 19
+              "Илларилнова Ю.В.": {
+                "avg": 3.9,
+                "percent": 78.0,
+                "count": 20
               },
               "Скрипник А.Н.": {
-                "avg": 4.2,
-                "percent": 84.0,
-                "count": 30
+                "avg": 4.19,
+                "percent": 83.9,
+                "count": 31
               },
               "Филатова А.А.": {
                 "avg": 4.75,
@@ -29759,10 +29999,28 @@
         },
         {
           "date": "21.12.2026",
+          "lesson_num": "1",
+          "subject": "Алгебра",
+          "subject_norm": "Алгебра",
+          "topic": "Аттестация",
+          "hw": "не задано",
+          "teacher": "Пацхверова Ю.К."
+        },
+        {
+          "date": "21.12.2026",
+          "lesson_num": "2",
+          "subject": "Геометрия",
+          "subject_norm": "Геометрия",
+          "topic": "Аттестация",
+          "hw": "не задано",
+          "teacher": "Пацхверова Ю.К."
+        },
+        {
+          "date": "21.12.2026",
           "lesson_num": "4",
           "subject": "Английский язык",
           "subject_norm": "Английский язык",
-          "topic": "",
+          "topic": "For/since p41",
           "hw": "Рабочая тетрадь стр 21-22 упр 1,2",
           "teacher": "Илларионова Ю.В."
         },
@@ -31376,6 +31634,12 @@
               "subject": "Англ.язык/ Алгебра",
               "value": 4,
               "raw": "/4"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Англ.яз",
+              "value": 4,
+              "raw": "оп 15 мин.;4-д.з"
             }
           ],
           "absences": [
@@ -31640,13 +31904,17 @@
             {
               "date": "15.12.2026",
               "subject": "Русский язык"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Англ.яз"
             }
           ],
           "stats": {
             "avg": 3.93,
-            "count": 266,
+            "count": 267,
             "absences_count": 63,
-            "late_count": 2
+            "late_count": 3
           },
           "metrics": {
             "relation_percent": 81.0,
@@ -31697,14 +31965,14 @@
               "Перевозчикова Н.П.": {
                 "avg": 3.91,
                 "percent": 78.1,
-                "count": 147
+                "count": 148
               },
               "Касимова Р. Б.": {
                 "avg": 4.56,
                 "percent": 91.2,
                 "count": 41
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.59,
                 "percent": 71.8,
                 "count": 77
@@ -31720,9 +31988,9 @@
                 "count": 102
               },
               "Борисова Е. Я.": {
-                "avg": 3.68,
+                "avg": 3.69,
                 "percent": 73.7,
-                "count": 106
+                "count": 107
               },
               "Куряков И. Е.": {
                 "avg": 3.34,
@@ -31749,15 +32017,15 @@
                 "percent": 68.5,
                 "count": 47
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 4.05,
                 "percent": 81.1,
-                "count": 37
+                "count": 38
               },
               "Скрипник А.Н.": {
                 "avg": 4.11,
-                "percent": 82.2,
-                "count": 46
+                "percent": 82.1,
+                "count": 47
               },
               "Арутюнян Ю. Г.": {
                 "avg": 5.0,
@@ -33450,6 +33718,12 @@
               "subject": "Англ.язык/ Алгебра",
               "value": 4,
               "raw": "/4"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Англ.яз",
+              "value": 4,
+              "raw": "4-д.з"
             }
           ],
           "absences": [
@@ -33621,7 +33895,7 @@
           "late": [],
           "stats": {
             "avg": 4.07,
-            "count": 272,
+            "count": 273,
             "absences_count": 41,
             "late_count": 0
           },
@@ -33709,14 +33983,14 @@
               "Перевозчикова Н.П.": {
                 "avg": 3.96,
                 "percent": 79.2,
-                "count": 142
+                "count": 143
               },
               "Касимова Р. Б.": {
                 "avg": 4.26,
                 "percent": 85.2,
                 "count": 41
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.97,
                 "percent": 79.5,
                 "count": 72
@@ -33734,7 +34008,7 @@
               "Борисова Е. Я.": {
                 "avg": 3.85,
                 "percent": 77.0,
-                "count": 102
+                "count": 103
               },
               "Куряков И. Е.": {
                 "avg": 3.9,
@@ -33761,15 +34035,15 @@
                 "percent": 77.9,
                 "count": 46
               },
-              "Илларионова Ю.В.": {
-                "avg": 3.59,
-                "percent": 71.8,
-                "count": 37
+              "Илларилнова Ю.В.": {
+                "avg": 3.6,
+                "percent": 72.0,
+                "count": 38
               },
               "Скрипник А.Н.": {
-                "avg": 3.64,
-                "percent": 72.8,
-                "count": 45
+                "avg": 3.65,
+                "percent": 72.9,
+                "count": 46
               },
               "Решетов А.М.": {
                 "avg": 3.88,
@@ -34652,6 +34926,12 @@
               "subject": "Информатика",
               "value": 5,
               "raw": "5"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Англ.яз",
+              "value": 5,
+              "raw": "5-д.з"
             }
           ],
           "absences": [
@@ -34766,8 +35046,8 @@
           ],
           "late": [],
           "stats": {
-            "avg": 4.39,
-            "count": 137,
+            "avg": 4.4,
+            "count": 138,
             "absences_count": 27,
             "late_count": 0
           },
@@ -34792,25 +35072,25 @@
                 "percent": 96.4,
                 "count": 11
               },
-              "Илларионова Ю.В.": {
-                "avg": 4.29,
-                "percent": 85.9,
-                "count": 17
+              "Илларилнова Ю.В.": {
+                "avg": 4.33,
+                "percent": 86.7,
+                "count": 18
               },
               "Перевозчикова Н.П.": {
-                "avg": 4.2,
-                "percent": 83.9,
-                "count": 73
+                "avg": 4.21,
+                "percent": 84.2,
+                "count": 74
               },
               "Борисова Е. Я.": {
-                "avg": 4.0,
-                "percent": 80.0,
-                "count": 55
+                "avg": 4.02,
+                "percent": 80.3,
+                "count": 56
               },
               "Скрипник А.Н.": {
-                "avg": 4.43,
-                "percent": 88.6,
-                "count": 21
+                "avg": 4.45,
+                "percent": 89.1,
+                "count": 22
               },
               "Купцова Р. Ю.": {
                 "avg": 4.33,
@@ -34832,7 +35112,7 @@
                 "percent": 86.7,
                 "count": 6
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.89,
                 "percent": 77.8,
                 "count": 42
@@ -36429,6 +36709,12 @@
               "subject": "Англ.язык/ Алгебра",
               "value": 3,
               "raw": "/3"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Англ.яз",
+              "value": 3,
+              "raw": "оп.15 мин;3-д.з"
             }
           ],
           "absences": [
@@ -36677,13 +36963,17 @@
             {
               "date": "15.12.2026",
               "subject": "Русский язык"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Англ.яз"
             }
           ],
           "stats": {
             "avg": 3.46,
-            "count": 248,
+            "count": 249,
             "absences_count": 59,
-            "late_count": 2
+            "late_count": 3
           },
           "metrics": {
             "relation_percent": 70.0,
@@ -36762,14 +37052,14 @@
               "Перевозчикова Н.П.": {
                 "avg": 3.21,
                 "percent": 64.2,
-                "count": 121
+                "count": 122
               },
               "Касимова Р. Б.": {
                 "avg": 4.14,
                 "percent": 82.7,
                 "count": 37
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.02,
                 "percent": 60.5,
                 "count": 64
@@ -36786,8 +37076,8 @@
               },
               "Борисова Е. Я.": {
                 "avg": 2.96,
-                "percent": 59.2,
-                "count": 85
+                "percent": 59.3,
+                "count": 86
               },
               "Куряков И. Е.": {
                 "avg": 2.78,
@@ -36814,15 +37104,15 @@
                 "percent": 54.8,
                 "count": 33
               },
-              "Илларионова Ю.В.": {
-                "avg": 3.1,
+              "Илларилнова Ю.В.": {
+                "avg": 3.09,
                 "percent": 61.9,
-                "count": 28
+                "count": 29
               },
               "Скрипник А.Н.": {
                 "avg": 3.13,
                 "percent": 62.6,
-                "count": 35
+                "count": 36
               },
               "Арутюнян Ю. Г.": {
                 "avg": 5.0,
@@ -38707,6 +38997,12 @@
               "subject": "ИЗО",
               "value": 5,
               "raw": "5"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Англ.яз",
+              "value": 2,
+              "raw": "2-д.з"
             }
           ],
           "absences": [
@@ -38870,13 +39166,13 @@
             }
           ],
           "stats": {
-            "avg": 3.97,
-            "count": 304,
+            "avg": 3.96,
+            "count": 305,
             "absences_count": 34,
             "late_count": 5
           },
           "metrics": {
-            "relation_percent": 80.8,
+            "relation_percent": 80.7,
             "recovery_percent": 0,
             "recovery_avg": 0,
             "recovery_events": 0,
@@ -38914,16 +39210,16 @@
                 "count": 25
               },
               "Перевозчикова Н.П.": {
-                "avg": 3.81,
-                "percent": 76.2,
-                "count": 170
+                "avg": 3.79,
+                "percent": 75.8,
+                "count": 171
               },
               "Касимова Р. Б.": {
                 "avg": 4.6,
                 "percent": 92.1,
                 "count": 53
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.61,
                 "percent": 72.1,
                 "count": 95
@@ -38939,9 +39235,9 @@
                 "count": 115
               },
               "Борисова Е. Я.": {
-                "avg": 3.53,
-                "percent": 70.6,
-                "count": 122
+                "avg": 3.51,
+                "percent": 70.2,
+                "count": 123
               },
               "Куряков И. Е.": {
                 "avg": 3.44,
@@ -38968,15 +39264,15 @@
                 "percent": 69.7,
                 "count": 54
               },
-              "Илларионова Ю.В.": {
-                "avg": 3.67,
-                "percent": 73.5,
-                "count": 41
+              "Илларилнова Ю.В.": {
+                "avg": 3.6,
+                "percent": 72.0,
+                "count": 42
               },
               "Скрипник А.Н.": {
-                "avg": 3.89,
-                "percent": 77.8,
-                "count": 53
+                "avg": 3.82,
+                "percent": 76.5,
+                "count": 54
               },
               "Арутюнян Ю. Г.": {
                 "avg": 5.0,
@@ -40801,6 +41097,22 @@
             {
               "date": "18.12.2026",
               "subject": "Геометрия /Биология"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Англ.яз"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Алгебра"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Геометрия"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "ВиС"
             }
           ],
           "late": [
@@ -40824,7 +41136,7 @@
           "stats": {
             "avg": 4.09,
             "count": 235,
-            "absences_count": 88,
+            "absences_count": 92,
             "late_count": 4
           },
           "metrics": {
@@ -40925,7 +41237,7 @@
                 "percent": 88.9,
                 "count": 46
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.73,
                 "percent": 74.6,
                 "count": 66
@@ -40970,7 +41282,7 @@
                 "percent": 68.3,
                 "count": 36
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 3.82,
                 "percent": 76.4,
                 "count": 30
@@ -42971,6 +43283,22 @@
             {
               "date": "18.12.2026",
               "subject": "Англ.язык/ Алгебра"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Англ.яз"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Алгебра"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Геометрия"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "ВиС"
             }
           ],
           "late": [
@@ -43002,7 +43330,7 @@
           "stats": {
             "avg": 3.98,
             "count": 295,
-            "absences_count": 40,
+            "absences_count": 44,
             "late_count": 6
           },
           "metrics": {
@@ -43053,7 +43381,7 @@
                 "percent": 83.1,
                 "count": 47
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.46,
                 "percent": 69.3,
                 "count": 84
@@ -43098,7 +43426,7 @@
                 "percent": 69.1,
                 "count": 48
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 3.02,
                 "percent": 60.4,
                 "count": 38
@@ -46860,6 +47188,15 @@
         },
         {
           "date": "21.12.2026",
+          "lesson_num": "1",
+          "subject": "Англ.яз",
+          "subject_norm": "Английский язык",
+          "topic": "Реклама и ее роль.",
+          "hw": "упр.5-а стр.27",
+          "teacher": "Перевозчикова Н.П."
+        },
+        {
+          "date": "21.12.2026",
           "lesson_num": "2",
           "subject": "Литература",
           "subject_norm": "Литература",
@@ -46869,12 +47206,30 @@
         },
         {
           "date": "21.12.2026",
+          "lesson_num": "4",
+          "subject": "Алгебра",
+          "subject_norm": "Алгебра",
+          "topic": "Аттестация",
+          "hw": "не задано",
+          "teacher": "Пацхверова Ю.К."
+        },
+        {
+          "date": "21.12.2026",
           "lesson_num": "5",
-          "subject": "Русский язык",
-          "subject_norm": "Русский язык",
-          "topic": "Правописание суффиксов",
-          "hw": "",
-          "teacher": "Злобин М.Б."
+          "subject": "Геометрия",
+          "subject_norm": "Геометрия",
+          "topic": "Аттестация",
+          "hw": "не задано",
+          "teacher": "Пацхверова Ю.К."
+        },
+        {
+          "date": "21.12.2026",
+          "lesson_num": "6",
+          "subject": "ВиС",
+          "subject_norm": "ВиС",
+          "topic": "Аттестация",
+          "hw": "не задано",
+          "teacher": "Пацхверова Ю.К."
         },
         {
           "date": "22.12.2026",
@@ -48552,6 +48907,18 @@
               "subject": "Литература",
               "value": 5,
               "raw": "5"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Информатика",
+              "value": 5,
+              "raw": "5"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Английский язык",
+              "value": 5,
+              "raw": "5"
             }
           ],
           "absences": [
@@ -48755,8 +49122,8 @@
             }
           ],
           "stats": {
-            "avg": 4.5,
-            "count": 277,
+            "avg": 4.51,
+            "count": 279,
             "absences_count": 43,
             "late_count": 6
           },
@@ -48790,7 +49157,7 @@
             ],
             "streak": 9,
             "relations_by_teacher": {
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 4.37,
                 "percent": 87.3,
                 "count": 96
@@ -48807,13 +49174,13 @@
               },
               "Перевозчикова Н.П.": {
                 "avg": 4.4,
-                "percent": 87.9,
-                "count": 132
+                "percent": 88.0,
+                "count": 133
               },
               "Борисова Е. Я.": {
-                "avg": 4.37,
-                "percent": 87.5,
-                "count": 97
+                "avg": 4.38,
+                "percent": 87.6,
+                "count": 98
               },
               "Куряков И. Е.": {
                 "avg": 4.21,
@@ -48895,20 +49262,20 @@
                 "percent": 97.3,
                 "count": 15
               },
-              "Илларионова Ю.В.": {
-                "avg": 4.76,
-                "percent": 95.3,
-                "count": 17
+              "Илларилнова Ю.В.": {
+                "avg": 4.78,
+                "percent": 95.6,
+                "count": 18
               },
               "Скрипник А.Н.": {
                 "avg": 4.86,
-                "percent": 97.1,
-                "count": 28
+                "percent": 97.2,
+                "count": 29
               },
               "Филатова А.А.": {
-                "avg": 4.93,
-                "percent": 98.7,
-                "count": 15
+                "avg": 4.94,
+                "percent": 98.8,
+                "count": 16
               },
               "Шпагина М. А.": {
                 "avg": 5.0,
@@ -50845,13 +51212,17 @@
             {
               "date": "04.12.2026",
               "subject": "Информатика"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Информатика"
             }
           ],
           "stats": {
             "avg": 3.81,
             "count": 258,
             "absences_count": 49,
-            "late_count": 42
+            "late_count": 43
           },
           "metrics": {
             "relation_percent": 74.8,
@@ -50898,7 +51269,7 @@
                 "percent": 80.0,
                 "count": 40
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.32,
                 "percent": 66.4,
                 "count": 99
@@ -50993,7 +51364,7 @@
                 "percent": 62.4,
                 "count": 27
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 4.0,
                 "percent": 80.0,
                 "count": 12
@@ -51958,6 +52329,24 @@
               "subject": "Литература",
               "value": 5,
               "raw": "5"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Информатика",
+              "value": 5,
+              "raw": "5, оп на 5 мин"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Информатика",
+              "value": 5,
+              "raw": "5, оп на 5 мин"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Английский язык",
+              "value": 4,
+              "raw": "4"
             }
           ],
           "absences": [
@@ -52714,16 +53103,20 @@
             {
               "date": "18.12.2026",
               "subject": "Информатика"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Информатика"
             }
           ],
           "stats": {
-            "avg": 4.02,
-            "count": 156,
+            "avg": 4.03,
+            "count": 159,
             "absences_count": 174,
-            "late_count": 14
+            "late_count": 15
           },
           "metrics": {
-            "relation_percent": 80.5,
+            "relation_percent": 80.6,
             "recovery_percent": 78.0,
             "recovery_avg": 3.9,
             "recovery_events": 19,
@@ -52872,14 +53265,14 @@
               "Перевозчикова Н.П.": {
                 "avg": 3.95,
                 "percent": 78.9,
-                "count": 91
+                "count": 92
               },
               "Касимова Р. Б.": {
                 "avg": 3.74,
                 "percent": 74.7,
                 "count": 18
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.97,
                 "percent": 79.4,
                 "count": 62
@@ -52897,7 +53290,7 @@
               "Борисова Е. Я.": {
                 "avg": 3.97,
                 "percent": 79.5,
-                "count": 72
+                "count": 73
               },
               "Куряков И. Е.": {
                 "avg": 3.57,
@@ -52930,9 +53323,9 @@
                 "count": 3
               },
               "Скрипник А.Н.": {
-                "avg": 4.12,
-                "percent": 82.4,
-                "count": 17
+                "avg": 4.11,
+                "percent": 82.2,
+                "count": 18
               },
               "Купцова Р. Ю.": {
                 "avg": 4.09,
@@ -52969,10 +53362,10 @@
                 "percent": 88.1,
                 "count": 32
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 3.92,
-                "percent": 78.3,
-                "count": 12
+                "percent": 78.5,
+                "count": 13
               },
               "Решетов А.М.": {
                 "avg": 3.67,
@@ -52985,9 +53378,9 @@
                 "count": 16
               },
               "Филатова А.А.": {
-                "avg": 4.25,
-                "percent": 85.0,
-                "count": 8
+                "avg": 4.4,
+                "percent": 88.0,
+                "count": 10
               },
               "Шпагина М. А.": {
                 "avg": 5.0,
@@ -56768,11 +57161,38 @@
         },
         {
           "date": "21.12.2026",
+          "lesson_num": "1",
+          "subject": "Информатика",
+          "subject_norm": "Информатика",
+          "topic": "Аттестация. Создание новогодней презентации",
+          "hw": "нет",
+          "teacher": "Филатова А.А."
+        },
+        {
+          "date": "21.12.2026",
           "lesson_num": "2",
           "subject": "Английский язык",
           "subject_norm": "Английский язык",
           "topic": "Conditional 3 . What do we learn?",
           "hw": "Стр. 35 упр 3а ответить на вопросы письменно в тетрадь",
+          "teacher": "Илларионова Ю.В."
+        },
+        {
+          "date": "21.12.2026",
+          "lesson_num": "3",
+          "subject": "История",
+          "subject_norm": "История",
+          "topic": "АТТ",
+          "hw": "без дз",
+          "teacher": "Скрипник А.Н."
+        },
+        {
+          "date": "22.12.2026",
+          "lesson_num": "2",
+          "subject": "Английский язык",
+          "subject_norm": "Английский язык",
+          "topic": "How do we learn English? p39",
+          "hw": "Доделать стр 38 упр 3 .",
           "teacher": "Илларионова Ю.В."
         },
         {
@@ -58542,7 +58962,7 @@
             ],
             "streak": 13,
             "relations_by_teacher": {
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 4.5,
                 "percent": 90.0,
                 "count": 82
@@ -58612,7 +59032,7 @@
                 "percent": 100.0,
                 "count": 9
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 5.0,
                 "percent": 100.0,
                 "count": 16
@@ -60259,7 +60679,7 @@
                 "percent": 95.0,
                 "count": 32
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 4.79,
                 "percent": 95.8,
                 "count": 19
@@ -60274,7 +60694,7 @@
                 "percent": 95.0,
                 "count": 24
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 4.42,
                 "percent": 88.5,
                 "count": 76
@@ -62133,7 +62553,7 @@
                 "percent": 92.3,
                 "count": 31
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 4.22,
                 "percent": 84.4,
                 "count": 18
@@ -62148,7 +62568,7 @@
                 "percent": 87.8,
                 "count": 23
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.79,
                 "percent": 75.8,
                 "count": 88
@@ -63602,6 +64022,10 @@
             {
               "date": "18.12.2026",
               "subject": "Информатика"
+            },
+            {
+              "date": "21.12.2026",
+              "subject": "Английский язык"
             }
           ],
           "late": [
@@ -63653,7 +64077,7 @@
           "stats": {
             "avg": 3.67,
             "count": 144,
-            "absences_count": 121,
+            "absences_count": 122,
             "late_count": 11
           },
           "metrics": {
@@ -63743,7 +64167,7 @@
                 "percent": 90.9,
                 "count": 22
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 3.45,
                 "percent": 69.1,
                 "count": 10
@@ -63758,7 +64182,7 @@
                 "percent": 73.3,
                 "count": 14
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.2,
                 "percent": 63.9,
                 "count": 50
@@ -65528,7 +65952,7 @@
             ],
             "streak": 9,
             "relations_by_teacher": {
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.48,
                 "percent": 69.7,
                 "count": 52
@@ -65578,7 +66002,7 @@
                 "percent": 96.7,
                 "count": 12
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 4.54,
                 "percent": 90.8,
                 "count": 13
@@ -67293,7 +67717,7 @@
             ],
             "streak": 8,
             "relations_by_teacher": {
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.19,
                 "percent": 63.8,
                 "count": 53
@@ -67343,7 +67767,7 @@
                 "percent": 71.8,
                 "count": 44
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 3.2,
                 "percent": 64.0,
                 "count": 9
@@ -68908,7 +69332,7 @@
                 "percent": 84.6,
                 "count": 34
               },
-              "Илларионова Ю.В.": {
+              "Илларилнова Ю.В.": {
                 "avg": 4.59,
                 "percent": 91.8,
                 "count": 17
@@ -68923,7 +69347,7 @@
                 "percent": 90.9,
                 "count": 22
               },
-              " 3ацепина Н.И.": {
+              "Зацепина Н. И.": {
                 "avg": 3.29,
                 "percent": 65.7,
                 "count": 77
@@ -72999,6 +73423,15 @@
         },
         {
           "date": "21.12.2026",
+          "lesson_num": "1",
+          "subject": "Проектная деятельность",
+          "subject_norm": "Проектная деятельность",
+          "topic": "Проектная деятельность",
+          "hw": "",
+          "teacher": "Скрипник А.Н."
+        },
+        {
+          "date": "21.12.2026",
           "lesson_num": "3",
           "subject": "Английский язык",
           "subject_norm": "Английский язык",
@@ -73014,13 +73447,22 @@
           "topic": "Наследственность/",
           "hw": "Номера 5,6,7,8 в чате/",
           "teacher": "Геккер В.Ю./"
+        },
+        {
+          "date": "24.12.2026",
+          "lesson_num": "6",
+          "subject": "Английский язык",
+          "subject_norm": "Английский язык",
+          "topic": "Dependent prepositions.key word formation p 51",
+          "hw": "Стр 51 упр 10 phrasal verbs",
+          "teacher": "Илларионова Ю.В."
         }
       ]
     }
   },
   "teachers": {
     "Решетов А.М.": {
-      "grades_count": 998,
+      "grades_count": 1004,
       "subjects": [
         "Алгебра",
         "Алгебра ЕГЭ",
@@ -73049,10 +73491,10 @@
         "Физика/Русский (Витя)"
       ],
       "grades_by_value": {
-        "2": 88,
+        "2": 90,
         "3": 199,
-        "4": 394,
-        "5": 317
+        "4": 397,
+        "5": 318
       },
       "most_common": 4,
       "top_students": {
@@ -73118,8 +73560,8 @@
             "count": 26
           },
           {
-            "name": "Сергеева Екатерина",
-            "count": 24
+            "name": "Дорофеев Владимир",
+            "count": 25
           }
         ],
         "5": [
@@ -73133,7 +73575,7 @@
           },
           {
             "name": "Маланина Лика",
-            "count": 31
+            "count": 32
           },
           {
             "name": "Билгич Диана",
@@ -73335,7 +73777,7 @@
         "Решетов А.М."
       ]
     },
-    " 3ацепина Н.И.": {
+    "Зацепина Н. И.": {
       "grades_count": 241,
       "subjects": [
         ",География",
@@ -73652,8 +74094,8 @@
         "Зацепина НИ."
       ]
     },
-    "Илларионова Ю.В.": {
-      "grades_count": 318,
+    "Илларилнова Ю.В.": {
+      "grades_count": 322,
       "subjects": [
         "Английский язык",
         "Английский язык\n/ Информатика",
@@ -73677,8 +74119,8 @@
       "grades_by_value": {
         "2": 5,
         "3": 51,
-        "4": 121,
-        "5": 141
+        "4": 124,
+        "5": 142
       },
       "most_common": 5,
       "top_students": {
@@ -73725,7 +74167,7 @@
         "4": [
           {
             "name": "Соколов Александр",
-            "count": 15
+            "count": 16
           },
           {
             "name": "Касимова Ралина",
@@ -73733,7 +74175,7 @@
           },
           {
             "name": "Сергеева Екатерина",
-            "count": 10
+            "count": 11
           },
           {
             "name": "Билгич Диана",
@@ -73763,7 +74205,7 @@
           },
           {
             "name": "Билгич Диана",
-            "count": 14
+            "count": 15
           }
         ]
       },
@@ -73909,6 +74351,10 @@
           "count": 2
         },
         {
+          "word": "доделать",
+          "count": 2
+        },
+        {
           "word": "переводить",
           "count": 2
         },
@@ -73962,10 +74408,6 @@
         },
         {
           "word": "test",
-          "count": 1
-        },
-        {
-          "word": "numbers",
           "count": 1
         }
       ],
@@ -75246,7 +75688,7 @@
       ]
     },
     "Филатова А.А.": {
-      "grades_count": 472,
+      "grades_count": 484,
       "subjects": [
         "/ Информатика",
         "/ Информатика/Русский язык/ Физкультура",
@@ -75273,9 +75715,9 @@
       ],
       "grades_by_value": {
         "2": 11,
-        "3": 36,
-        "4": 147,
-        "5": 278
+        "3": 37,
+        "4": 149,
+        "5": 287
       },
       "most_common": 5,
       "top_students": {
@@ -75315,18 +75757,18 @@
             "count": 5
           },
           {
-            "name": "Ушаков Любомир",
+            "name": "Лебедев Дмитрий",
             "count": 3
           },
           {
-            "name": "Лебедев Дмитрий",
-            "count": 2
+            "name": "Ушаков Любомир",
+            "count": 3
           }
         ],
         "4": [
           {
             "name": "Лебеденко Михаил",
-            "count": 13
+            "count": 14
           },
           {
             "name": "Куряков Иван",
@@ -75355,16 +75797,16 @@
             "count": 19
           },
           {
+            "name": "Маланина Лика",
+            "count": 18
+          },
+          {
             "name": "Тур Валентин",
             "count": 17
           },
           {
-            "name": "Маланина Лика",
-            "count": 16
-          },
-          {
-            "name": "Щека Михаил",
-            "count": 14
+            "name": "Билгич Диана",
+            "count": 15
           }
         ]
       },
@@ -75692,7 +76134,7 @@
       ]
     },
     "Пацхверова Ю. К.": {
-      "grades_count": 637,
+      "grades_count": 645,
       "subjects": [
         "Алгебра",
         "Алгебра / Информатика",
@@ -75743,9 +76185,9 @@
       ],
       "grades_by_value": {
         "2": 50,
-        "3": 194,
-        "4": 216,
-        "5": 177
+        "3": 196,
+        "4": 218,
+        "5": 181
       },
       "most_common": 4,
       "top_students": {
@@ -75778,7 +76220,7 @@
           },
           {
             "name": "Сивенков Виктор",
-            "count": 29
+            "count": 31
           },
           {
             "name": "Иванов Владислав",
@@ -75818,15 +76260,15 @@
         "5": [
           {
             "name": "Бокова Ева",
-            "count": 41
+            "count": 43
           },
           {
             "name": "Щека Михаил",
-            "count": 31
+            "count": 32
           },
           {
             "name": "Бурова Анна",
-            "count": 20
+            "count": 21
           },
           {
             "name": "Ушаков Любомир",
@@ -76046,7 +76488,7 @@
       ]
     },
     "Перевозчикова Н.П.": {
-      "grades_count": 564,
+      "grades_count": 569,
       "subjects": [
         "Алгебра /Англ.язык",
         "Алгебра/Англ.яз",
@@ -76085,10 +76527,10 @@
         "Русский язык/Англ.яз"
       ],
       "grades_by_value": {
-        "2": 31,
-        "3": 170,
-        "4": 211,
-        "5": 152
+        "2": 32,
+        "3": 171,
+        "4": 213,
+        "5": 153
       },
       "most_common": 4,
       "top_students": {
@@ -76107,7 +76549,7 @@
           },
           {
             "name": "Касимов Тимур",
-            "count": 3
+            "count": 4
           },
           {
             "name": "Короткова Дарья",
@@ -76121,7 +76563,7 @@
           },
           {
             "name": "Каплун Дария",
-            "count": 29
+            "count": 30
           },
           {
             "name": "Дорофеев Владимир",
@@ -76139,11 +76581,11 @@
         "4": [
           {
             "name": "Савина Анна",
-            "count": 25
+            "count": 26
           },
           {
             "name": "Иванов Владислав",
-            "count": 25
+            "count": 26
           },
           {
             "name": "Касимов Тимур",
@@ -76172,11 +76614,11 @@
             "count": 12
           },
           {
-            "name": "Иванов Владислав",
+            "name": "Сухов Кирилл",
             "count": 11
           },
           {
-            "name": "Касимов Тимур",
+            "name": "Иванов Владислав",
             "count": 11
           }
         ]
@@ -78680,7 +79122,7 @@
       {
         "name": "Савостин Тимофей",
         "class": "5",
-        "value": 92.4
+        "value": 91.2
       },
       {
         "name": "Билгич Диана",
@@ -78700,17 +79142,17 @@
       {
         "name": "Никифорова Ирина",
         "class": "7",
-        "value": 86.1
-      },
-      {
-        "name": "Редеша Семён",
-        "class": "6",
-        "value": 84.9
+        "value": 85.9
       },
       {
         "name": "Касимова Ралина",
         "class": "7",
         "value": 84.8
+      },
+      {
+        "name": "Редеша Семён",
+        "class": "6",
+        "value": 84.4
       },
       {
         "name": "Теряева Кристина",
@@ -78738,24 +79180,24 @@
         "value": 81.0
       },
       {
-        "name": "Лебедев Дмитрий",
-        "class": "6",
-        "value": 80.9
+        "name": "Соколов Александр",
+        "class": "7",
+        "value": 80.8
       },
       {
         "name": "Касимов Тимур",
         "class": "8",
-        "value": 80.8
-      },
-      {
-        "name": "Соколов Александр",
-        "class": "7",
         "value": 80.7
       },
       {
         "name": "Сергеева Екатерина",
         "class": "9",
-        "value": 80.5
+        "value": 80.6
+      },
+      {
+        "name": "Лебедев Дмитрий",
+        "class": "6",
+        "value": 80.3
       },
       {
         "name": "Ушаков Любомир",
@@ -78800,10 +79242,15 @@
       {
         "name": "Сивенков Виктор",
         "class": "7",
-        "value": 66.9
+        "value": 67.0
       }
     ],
     "recovery": [
+      {
+        "name": "Щека Михаил",
+        "class": "5",
+        "value": 100.0
+      },
       {
         "name": "Лебеденко Михаил",
         "class": "6",
@@ -78830,14 +79277,14 @@
         "value": 100.0
       },
       {
-        "name": "Лебедев Дмитрий",
-        "class": "6",
-        "value": 96.7
-      },
-      {
         "name": "Бокова Ева",
         "class": "7",
         "value": 95.6
+      },
+      {
+        "name": "Лебедев Дмитрий",
+        "class": "6",
+        "value": 82.5
       },
       {
         "name": "Касимова Ралина",
@@ -78880,14 +79327,14 @@
         "value": 78.0
       },
       {
-        "name": "Редеша Семён",
-        "class": "6",
-        "value": 77.8
-      },
-      {
         "name": "Сухов Петр",
         "class": "10",
         "value": 77.8
+      },
+      {
+        "name": "Редеша Семён",
+        "class": "6",
+        "value": 71.7
       },
       {
         "name": "Короткова Дарья",
@@ -78921,11 +79368,6 @@
       },
       {
         "name": "Савостин Тимофей",
-        "class": "5",
-        "value": 0
-      },
-      {
-        "name": "Щека Михаил",
         "class": "5",
         "value": 0
       },
@@ -79119,7 +79561,7 @@
           "name": "Маланина Лика",
           "class": "6",
           "avg": 5.0,
-          "count": 14
+          "count": 16
         },
         {
           "name": "Никифорова Ирина",
@@ -79134,14 +79576,14 @@
           "count": 17
         },
         {
-          "name": "Щека Михаил",
-          "class": "5",
-          "avg": 4.93,
-          "count": 15
-        },
-        {
           "name": "Билгич Диана",
           "class": "9",
+          "avg": 4.94,
+          "count": 16
+        },
+        {
+          "name": "Щека Михаил",
+          "class": "5",
           "avg": 4.93,
           "count": 15
         },
@@ -79176,12 +79618,6 @@
           "count": 11
         },
         {
-          "name": "Редеша Семён",
-          "class": "6",
-          "avg": 4.75,
-          "count": 8
-        },
-        {
           "name": "Соколов Александр",
           "class": "7",
           "avg": 4.75,
@@ -79196,8 +79632,14 @@
         {
           "name": "Дорофеев Владимир",
           "class": "6",
-          "avg": 4.69,
-          "count": 16
+          "avg": 4.72,
+          "count": 18
+        },
+        {
+          "name": "Редеша Семён",
+          "class": "6",
+          "avg": 4.7,
+          "count": 10
         },
         {
           "name": "Тур Валентин",
@@ -79218,22 +79660,16 @@
           "count": 12
         },
         {
+          "name": "Сергеева Екатерина",
+          "class": "9",
+          "avg": 4.4,
+          "count": 10
+        },
+        {
           "name": "Куряков Иван",
           "class": "10",
           "avg": 4.38,
           "count": 21
-        },
-        {
-          "name": "Лебедев Дмитрий",
-          "class": "6",
-          "avg": 4.25,
-          "count": 8
-        },
-        {
-          "name": "Сергеева Екатерина",
-          "class": "9",
-          "avg": 4.25,
-          "count": 8
         },
         {
           "name": "Черницын Михаил",
@@ -79242,10 +79678,16 @@
           "count": 19
         },
         {
+          "name": "Лебедев Дмитрий",
+          "class": "6",
+          "avg": 4.2,
+          "count": 10
+        },
+        {
           "name": "Лебеденко Михаил",
           "class": "6",
-          "avg": 4.13,
-          "count": 15
+          "avg": 4.12,
+          "count": 16
         },
         {
           "name": "Подгорный Василий",
@@ -79312,8 +79754,8 @@
         {
           "name": "Билгич Диана",
           "class": "9",
-          "avg": 4.76,
-          "count": 17
+          "avg": 4.78,
+          "count": 18
         },
         {
           "name": "Маланина Лика",
@@ -79340,12 +79782,6 @@
           "count": 32
         },
         {
-          "name": "Никифорова Ирина",
-          "class": "7",
-          "avg": 4.6,
-          "count": 5
-        },
-        {
           "name": "Черницын Михаил",
           "class": "10",
           "avg": 4.59,
@@ -79358,10 +79794,16 @@
           "count": 13
         },
         {
+          "name": "Никифорова Ирина",
+          "class": "7",
+          "avg": 4.5,
+          "count": 6
+        },
+        {
           "name": "Сухов Кирилл",
           "class": "8",
-          "avg": 4.29,
-          "count": 17
+          "avg": 4.33,
+          "count": 18
         },
         {
           "name": "Куряков Иван",
@@ -79373,7 +79815,7 @@
           "name": "Иванов Владислав",
           "class": "8",
           "avg": 4.05,
-          "count": 37
+          "count": 38
         },
         {
           "name": "Короткова Дарья",
@@ -79391,13 +79833,13 @@
           "name": "Сергеева Екатерина",
           "class": "9",
           "avg": 3.92,
-          "count": 12
+          "count": 13
         },
         {
           "name": "Соколов Александр",
           "class": "7",
-          "avg": 3.89,
-          "count": 19
+          "avg": 3.9,
+          "count": 20
         },
         {
           "name": "Лебедев Дмитрий",
@@ -79408,14 +79850,14 @@
         {
           "name": "Касимов Тимур",
           "class": "8",
-          "avg": 3.76,
-          "count": 41
+          "avg": 3.71,
+          "count": 42
         },
         {
           "name": "Савина Анна",
           "class": "8",
           "avg": 3.68,
-          "count": 37
+          "count": 38
         },
         {
           "name": "Савостин Тимофей",
@@ -79451,7 +79893,7 @@
           "name": "Каплун Дария",
           "class": "8",
           "avg": 3.21,
-          "count": 28
+          "count": 29
         },
         {
           "name": "Дорофеев Владимир",
@@ -79799,37 +80241,37 @@
           "name": "Щека Михаил",
           "class": "5",
           "avg": 4.71,
-          "count": 58
-        },
-        {
-          "name": "Савостин Тимофей",
-          "class": "5",
-          "avg": 4.67,
-          "count": 3
+          "count": 59
         },
         {
           "name": "Маланина Лика",
           "class": "6",
           "avg": 4.58,
-          "count": 31
+          "count": 33
+        },
+        {
+          "name": "Савостин Тимофей",
+          "class": "5",
+          "avg": 4.5,
+          "count": 4
         },
         {
           "name": "Лебедев Дмитрий",
           "class": "6",
-          "avg": 4.15,
-          "count": 27
+          "avg": 4.07,
+          "count": 28
         },
         {
           "name": "Дорофеев Владимир",
           "class": "6",
-          "avg": 3.82,
-          "count": 38
+          "avg": 3.83,
+          "count": 40
         },
         {
           "name": "Редеша Семён",
           "class": "6",
-          "avg": 3.79,
-          "count": 29
+          "avg": 3.73,
+          "count": 30
         },
         {
           "name": "Лебеденко Михаил",
@@ -81084,8 +81526,8 @@
         {
           "name": "Бокова Ева",
           "class": "7",
-          "avg": 4.75,
-          "count": 20
+          "avg": 4.76,
+          "count": 21
         },
         {
           "name": "Гранкина Илона",
@@ -81096,8 +81538,8 @@
         {
           "name": "Бурова Анна",
           "class": "7",
-          "avg": 4.55,
-          "count": 11
+          "avg": 4.58,
+          "count": 12
         },
         {
           "name": "Теряева Кристина",
@@ -81180,8 +81622,8 @@
         {
           "name": "Соколов Александр",
           "class": "7",
-          "avg": 3.29,
-          "count": 21
+          "avg": 3.32,
+          "count": 22
         },
         {
           "name": "Касимов Тимур",
@@ -81216,8 +81658,8 @@
         {
           "name": "Сивенков Виктор",
           "class": "7",
-          "avg": 2.67,
-          "count": 18
+          "avg": 2.68,
+          "count": 19
         }
       ],
       "Геометрия": [
@@ -81236,8 +81678,8 @@
         {
           "name": "Бокова Ева",
           "class": "7",
-          "avg": 4.62,
-          "count": 13
+          "avg": 4.64,
+          "count": 14
         },
         {
           "name": "Теряева Кристина",
@@ -81356,8 +81798,8 @@
         {
           "name": "Сивенков Виктор",
           "class": "7",
-          "avg": 2.71,
-          "count": 14
+          "avg": 2.73,
+          "count": 15
         }
       ],
       "ВиС": [
